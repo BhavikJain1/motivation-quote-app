@@ -1,0 +1,145 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  justify-content: center;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+}
+
+.quote-card,
+.liked-section {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid #ececf2;
+  box-sizing: border-box;
+}
+
+.quote-label {
+  font-size: 0.85rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.75rem;
+}
+
+.quote-content {
+  margin: 0;
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+  color: #111827;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.quote-author {
+  margin: 0.75rem 0 0;
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.quote-error {
+  margin: 0.5rem 0 0;
+  color: #b45309;
+  font-size: 0.9rem;
+}
+
+.actions {
+  margin-top: 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.button {
+  border: none;
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-primary {
+  background: #111827;
+  color: #ffffff;
+}
+
+.button-like {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.button-like.liked {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.liked-title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #111827;
+}
+
+.empty-state {
+  margin-top: 1rem;
+  color: #6b7280;
+}
+
+.liked-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.liked-item {
+  border: 1px solid #ececf2;
+  border-radius: 12px;
+  padding: 0.875rem;
+  background: #fafafa;
+}
+
+.liked-content {
+  margin: 0;
+  color: #1f2937;
+}
+
+.liked-footer {
+  margin-top: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.liked-author {
+  color: #6b7280;
+}
+
+.button-remove {
+  background: transparent;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: 1rem 0.75rem;
+  }
+
+  .quote-card,
+  .liked-section {
+    padding: 1rem;
+  }
+}
